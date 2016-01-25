@@ -1,4 +1,7 @@
 Custom Automatic
 
-[[Custom Thermometer]]
-[[Custom Hardware Control]]
+
+* [[Custom Thermometer]]
+* [[Custom Hardware Control]]
+
+
