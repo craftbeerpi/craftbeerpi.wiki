@@ -1,3 +1,4 @@
 Custom Automatic
 
-[[Frodo Baggins]]
+[[Custom Thermometer]]
+[[Custom Hardware Control]]
