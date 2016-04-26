@@ -11,7 +11,7 @@ Change startup Config
 `sudo nano /etc/xdg/lxsession/LXDE-pi/autostart`
 Change the file that it looks like this
 
-`@lxpanel --profile LXDE`
+`@lxpanel --profile LXDE
 @pcmanfm --desktop --profile LXDE
 @xset s off
 @xset -dpms
