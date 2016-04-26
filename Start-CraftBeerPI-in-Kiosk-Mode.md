@@ -12,12 +12,12 @@ Change startup Config
 Change the file that it looks like this
 
 `@lxpanel --profile LXDE`
-`@pcmanfm --desktop --profile LXDE`
-`@xset s off`
-`@xset -dpms`
-`@xset s noblank`
-`@sed -i 's/"exited_cleanly": false/"exited_cleanly": true/' ~/.config/chromium/Default/Preferences`
-`@chromium --noerrdialogs --kiosk http://localhost:5000 --incognito`
+@pcmanfm --desktop --profile LXDE
+@xset s off
+@xset -dpms
+@xset s noblank
+@sed -i 's/"exited_cleanly": false/"exited_cleanly": true/' ~/.config/chromium/Default/Preferences
+@chromium --noerrdialogs --kiosk http://localhost:5000 --incognito`
 Reboot the Raspberry PI
 
-sudo reboot
+`sudo reboot`
