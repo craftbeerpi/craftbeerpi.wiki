@@ -5,19 +5,19 @@ Change your boot to desktop environment. This will start-up the GUI instead of t
 
 Install Chromium Browser
 
-sudo apt-get install chromium
+`sudo apt-get install chromium`
 Change startup Config
 
-sudo nano /etc/xdg/lxsession/LXDE-pi/autostart
+`sudo nano /etc/xdg/lxsession/LXDE-pi/autostart`
 Change the file that it looks like this
 
-@lxpanel --profile LXDE
-@pcmanfm --desktop --profile LXDE
-@xset s off
-@xset -dpms
-@xset s noblank
-@sed -i 's/"exited_cleanly": false/"exited_cleanly": true/' ~/.config/chromium/Default/Preferences
-@chromium --noerrdialogs --kiosk http://localhost:5000 --incognito
+`@lxpanel --profile LXDE`
+`@pcmanfm --desktop --profile LXDE`
+`@xset s off`
+`@xset -dpms`
+`@xset s noblank`
+`@sed -i 's/"exited_cleanly": false/"exited_cleanly": true/' ~/.config/chromium/Default/Preferences`
+`@chromium --noerrdialogs --kiosk http://localhost:5000 --incognito`
 Reboot the Raspberry PI
 
 sudo reboot
