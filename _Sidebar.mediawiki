@@ -12,6 +12,7 @@
 ** [[Dashboard]]
 ** [[Kettle]]
 ** [[Steps]]
+** [[Additional Hardware]]
 ** [[Import Recipes from Kleiner Brauhefer]]
 * [[Release Notes]]
 * [[Trouble Shooting]]
