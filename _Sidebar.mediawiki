@@ -10,7 +10,7 @@
 * [[Using CraftBeerPI]]
 ** [[Quick Start]]
 ** [[Dashboard]]
-** [[Kettle]
+** [[Kettle]]
 ** [[Steps]]
 ** [[Import Recipes from Kleiner Brauhefer]]
 * [[Release Notes]]
