@@ -4,6 +4,7 @@
 ** [[Gembird Setup]]
 ** [[Thermometer Setup]]
 ** [[Buzzer Setup]]
+** [[Hendi Setup]]
 * [[Software Installation]]
 ** [[First Installation]]
 ** [[Software Update]]
