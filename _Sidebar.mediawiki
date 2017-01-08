@@ -4,7 +4,7 @@
 ** [[Gembird Setup]]
 ** [[Thermometer Setup]]
 ** [[Buzzer Setup]]
-** [[Hendi Setup]]
+** [[Hendi Induction cooker model 3500 M  Setup]]
 * [[Software Installation]]
 ** [[First Installation]]
 ** [[Software Update]]
