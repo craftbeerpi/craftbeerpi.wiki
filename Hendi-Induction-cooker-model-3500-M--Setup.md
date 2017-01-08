@@ -17,7 +17,14 @@ By adding two relays and some kind of control for them it would be easy to switc
 Right now there are two Hendi modules "hendipid.py" and "hendipowerctrl.py". The first one is used when controlling the temperature of the wort, the second one is used when boiling. When using the power control module the output power is controlled by setting the "target temperature" for example a "target temperature" of 45 will correspond to about 2000W. 
 
 Example, a system with one kettle located on the Hendi cooker a 1-wire temperature sensor:
+
 1. Configure "Heater" to GPIO22
+
 2. Configure a "Thermometer" with name Thermometer
+
 3. Add a kettle in "Kettle Configuration" name it TempControl, select Thermometer and Heater. Select hendipid under control logic and configure if necessary. Set values in additional data.
+
 4. Add one more kettle in "Kettle configuration" (yea you need two even if you only have one). Name it PowerControl, select Thermometer and Heater. Select hendipowerctrl under control logic and configure if necessary. Set values in additional data.
+
+# How to use
+...
