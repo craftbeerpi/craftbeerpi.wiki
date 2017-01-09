@@ -28,3 +28,6 @@ Example, a system with one kettle located on the Hendi cooker a 1-wire temperatu
 
 # How to use
 ...
+
+# How to tune the PID controller
+...
