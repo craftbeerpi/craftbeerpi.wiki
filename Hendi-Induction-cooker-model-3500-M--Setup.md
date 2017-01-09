@@ -1,3 +1,5 @@
+# Warning
+**If any of 0V, 5V, ON/OFF, power or the RPi gets in contakt with the Hendi Chassis the cooker and RPi will be damaged beond repair.**
 
 # Hendi basics
 ![Hendi induction cooker](https://www.hendi.eu/ais/ais_data/category26/category9/article2/articlegroup4/239780_image1/preview)
