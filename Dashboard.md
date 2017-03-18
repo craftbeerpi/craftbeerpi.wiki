@@ -3,12 +3,12 @@
 To the left is the brew Sequence window.
 To the right is the Kettles setup (sets of heater and temperature probe) 
 
-Symbols list:
+* Symbols list:
 
-* CROSS HAIR:  
+* Cross hair:  
 Set target temperature manually
 
-* CAR:
+* Car:
 Start the Regulation, so based on actual Temperature input - and the chosen Target temperature the system will control the heater element to closely match the target temperature.
 When the target temperature is reached or surpassed it stops and wait for the temperature to drop.
 Several control schemes can be selected from the "kettle configuation" (the wrench symbol)
