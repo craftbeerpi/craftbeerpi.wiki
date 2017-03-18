@@ -3,7 +3,7 @@
 To the left is the brew Sequence window.
 To the right is the Kettles setup (sets of heater and temperature probe) 
 
-**Symbols list:**
+## Kettle icons list
 
 ### Cross hair:
 Set target temperature manually
