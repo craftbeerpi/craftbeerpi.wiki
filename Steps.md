@@ -15,7 +15,7 @@ Each step needs the following:
 
 Example:
 
-` Stepname  Type   Target_T  Timer[min]  Kettle`
+`Step_name  Type   Target_T  Timer[min]  Kettle`
 
 ` Step1     Auto      65          90     Pot1Electric`
 
