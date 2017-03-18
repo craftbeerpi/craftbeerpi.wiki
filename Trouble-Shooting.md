@@ -1,4 +1,4 @@
-# Temperature log window stops showing 
+## Temperature log window stops showing 
 Apply for: CraftBeer2.2
 
 * Solution : delete corrupted temperature LOG file(s).
@@ -12,5 +12,7 @@ Apply for: CraftBeer2.2
 `rm *.templog`
 
 now refresh the browser with CBP. (press F5)
+
+***
 
 
