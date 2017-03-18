@@ -1,4 +1,4 @@
-# Temperature log window does stops showing (often after a restart)
+# Temperature log window does stops showing 
 Apply for: CraftBeer2.2
 
 * Solution : delete corrupted temperature LOG file(s).
