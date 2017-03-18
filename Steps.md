@@ -15,11 +15,11 @@ Each step needs the following:
 
 Example:
 
-`Step_name  Type   Target_T  Timer[min]  Kettle`
+`Step_name --- Type --- Target_T --- Timer[min] --- Kettle`
 
-` Step1     Auto      65          90     Pot1Electric`
+` Step1 ------- Auto ----- 65 -------- 90 ---------- Pot1Electric`
 
-` Step2     Auto      77           1     Pot1Electric`
+` Step2 ------- Auto ----- 77 --------  1 ----------- Pot1Electric`
 
 
 If Start is pressed with above steps, the heater starts and wait for 65 Degrees is reached, when this happens the timer starts and in Auto temperature regulation mode it holds 65 Degrees for 90 minutes.
