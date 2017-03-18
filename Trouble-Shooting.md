@@ -7,7 +7,7 @@ Apply for: CraftBeer2.2
 
 * delete log files :
 * navigate to :        
-`$ /home/pi/craftbeerpi/log
+`/home/pi/craftbeerpi/log`
 * delete log files:    
-`$ rm *.templog
+`rm *.templog`
 
