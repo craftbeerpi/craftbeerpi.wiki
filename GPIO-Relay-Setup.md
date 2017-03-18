@@ -14,6 +14,8 @@ The relay or SSR is also used to isolate Mains voltages from the Raspberry PI.
 
 Caution:
 Mains is dangerous
+* when working on wiering, disconnect mains
 * take care not to touch mains signals
 * make sure circuit stays dry
 * secure high voltage lines/cables
+* remember water is conductive with mains
