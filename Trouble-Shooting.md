@@ -6,6 +6,8 @@ Apply for: CraftBeer2.2
 * backup the log files if needed first
 
 * delete log files :
-* navigate to :        /home/pi/craftbeerpi/log
-* delete log files:    rm *.templog
+* navigate to :        
+`$ /home/pi/craftbeerpi/log
+* delete log files:    
+`$ rm *.templog
 
