@@ -23,10 +23,10 @@ Example:
 
 
 If Start is pressed with above steps, the heater starts and wait for 65 Degrees is reached, when this happens the timer starts and in Auto temperature regulation mode it holds 65 Degrees for 90 minutes.
-At this point the heater starts again an when 77 DEG is reached, it holds for 1 minute.
+At this point the heater activates again and when 77 DEG is reached, it holds for 1 minute.
 Then the sequence stops.
-
-Note the buzzer (if used) gives a signal at start sequence, new step and stop sequence
 
 There is also an option to import local sequences via the Yellow "arrow up" symbol, or import via xml.
 Note these recopies needs to be edited and checked so you're kettle name is used.
+
+Note the buzzer (if used) gives a signal at start sequence, new step and stop sequence
