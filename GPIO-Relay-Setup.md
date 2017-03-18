@@ -3,7 +3,7 @@ Both types is DC controlled from the PIO.
 
 Note:
 SSR relay can ONLY control an AC (Mains) voltage. (SSR have advantages in power handling 48A/230VAC etc.)
-mechanical relays can control both AC/DC voltages.(10-12A/230VAC is common)
+mechanical relays control both AC and DC voltages.(10-12A/230VAC is common)
 
 Both can be used to control mains voltage to a heater, motor or agitator etc.
 
