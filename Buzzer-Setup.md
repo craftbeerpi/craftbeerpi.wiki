@@ -1,6 +1,6 @@
 The Buzzer is setup in the Configuration -> Configuration menu on the top screen.
 
-Via setting "Buzzer GPIO", the PIO you wish to use can be defined.
+Via the setting "Buzzer GPIO", the desired PIO number can be chosen.
 
 buzzer function: 
 
