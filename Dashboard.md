@@ -17,6 +17,6 @@ example: PIDLogic
 * Burner
 Manually starts the Heating element (chosen from hardware setup), this can be overruled if Automatic regulation is chosen (The car symbol)
 
-* Dual arrow 
+* Dual circular arrow 
 Start the Agitator (chosen from "kettle configuration", the wrench symbol)
-Note: a pump could be connected instead of an Agitators.
+Note: a pump could be connected instead of an Agitator.
