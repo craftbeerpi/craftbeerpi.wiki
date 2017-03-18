@@ -9,12 +9,14 @@ To the right is the Kettles setup (sets of heater and temperature probe)
 Set target temperature manually
 
 * Car:
-Start the Regulation, so based on actual Temperature input - and the chosen Target temperature the system will control the heater element to closely match the target temperature.
+Start the Automatic Regulation, so based on actual Temperature input - and the chosen Target temperature the system will control the heater element to closely match the target temperature.
 When the target temperature is reached or surpassed it stops and wait for the temperature to drop.
-Several control schemes can be selected from the "kettle configuation" (the wrench symbol)
+Several control schemes can be selected from the "kettle configuration" (the wrench symbol)
+example: PIDLogic
 
 * Burner
-Manually starts the Heating element (chosen from hardware setup)
+Manually starts the Heating element (chosen from hardware setup), this can be overruled if Automatic regulation is chosen (The car symbol)
 
 * Dual arrow 
-Start the pump (chosen from hardware setup)
+Start the Agitator (chosen from "kettle configuration", the wrench symbol)
+Note: a pump could be connected instead of an Agitators.
