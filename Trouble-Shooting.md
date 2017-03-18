@@ -11,3 +11,6 @@ Apply for: CraftBeer2.2
 * delete log files:    
 `rm *.templog`
 
+now refresh the browser with CBP. (press F5)
+
+
