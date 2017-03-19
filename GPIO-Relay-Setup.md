@@ -21,6 +21,10 @@ Heater, Agitator, pump, cooler etc.
 
 The SSR/relay also function as isolation between Mains voltage and the Raspberry PI.
 
+### Power / current you need
+If you have a 2000 Watt heater, and the mains voltage in you're country is 230V AC.
+Then the current the heater need is 2000W / 230V AC = 8.7 Ampere
+
 ### Caution working with mains:
 
 * when working on wiring, always disconnect mains
