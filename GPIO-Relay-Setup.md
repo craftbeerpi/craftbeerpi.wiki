@@ -18,7 +18,7 @@ Heater, Agitator, pump, cooler etc.
 
 The relay or SSR also function as isolation between Mains voltage and the Raspberry PI.
 
-###Caution working with mains:
+### Caution working with mains:
 
 * when working on wiring, always disconnect mains
 * take care not to touch mains signals
