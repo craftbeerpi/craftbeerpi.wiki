@@ -13,6 +13,7 @@ Apply for: CraftBeer2.2
 
 now refresh the browser with CBP. (press F5)
 
+You can do this in a terminal window, but also via the file explorer.
 ***
 
 
