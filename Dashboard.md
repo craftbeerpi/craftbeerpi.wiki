@@ -22,4 +22,5 @@ Manually starts the Heating element (chosen from hardware setup), this can be ov
 ### Dual circular arrow 
 
 Start the Agitator (chosen from "kettle configuration", the wrench symbol)
+
 Note: a pump could be connected instead of an Agitator.
