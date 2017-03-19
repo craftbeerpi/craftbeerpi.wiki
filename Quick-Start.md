@@ -22,3 +22,6 @@ input Height and Diameter of pot, to later use calculator on main window.
 5. Test Kettle setup(s):
 Press the Car symbol (auto temperature regulation)
 Test the setup with water in the kettle and the heater being controlled.
+It will now regulate to 50 Degrees, and keep temperature around the target 50 Deg.
+
+6. Do a brew once you have it working
