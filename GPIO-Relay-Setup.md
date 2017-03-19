@@ -4,19 +4,19 @@ Both types is DC controlled by the PIOs from the Reaspberry pi.
 Notes on relays:
 ### SSR relay 
 * ONLY control an AC (Mains) voltage.
-* SSR have advantages in power handling 48A/230VAC etc.
+* SSR have advantages in power handling 40A/230VAC etc.
 * SSR needs a heatsink mounted on the SSR for the heater, to prevent it from getting too hot. 
 
 ### Mechanical relays 
 * control both AC and DC voltages.
-* typical spec. 10 to 16A/230VAC
+* typical spec. 10A to 16A/230VAC
 
 Both relay types can be used to control mains voltage to a heater, motor or agitator etc.
 
 The purpose of controlling the relays is to control the devices needed to maintain a brew.
 Heater, Agitator, pump, cooler etc.
 
-The relay or SSR is also used to isolate Mains voltages from the Raspberry PI.
+The relay or SSR also function as isolation between Mains voltage and the Raspberry PI.
 
 Caution:
 Mains is dangerous
