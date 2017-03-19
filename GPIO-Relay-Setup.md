@@ -10,9 +10,11 @@ Both types is DC controlled by the PIOs from the Reaspberry pi.
 
 ### Mechanical relays 
 * PIO can not directly control the Relay, a driver IC or transistor must be used. (ULM2803 etc.)
+* Addon boards with relay and driver is available for Raspberry or Arduino, with screw terminals.
+* Addon boards usually have an opto coupler and a transistor to drive the relay. 
 * control both AC and DC voltages.
 * typical spec. 10A to 16A/230VAC
-* Addon boards with relay and driver is available for Raspberry or Arduino, with screw terminals.
+
 
 Both relay types can be used to control mains voltage to a heater, motor or agitator etc.
 
