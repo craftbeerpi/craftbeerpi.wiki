@@ -3,7 +3,7 @@ Quick steps are:
 1. Configuration -> Hardware
 Set up PIOs to be used, and connected hardware
 temperature sensors, Pumps, heater, agitator.
-Be specific with naming, this makes it easier later.(do NOT use a blank name)
+Be specific with naming, this makes it easier later.(do NOT use blank names)
 
 2. Configuration -> Configuration 
 * Degrees or Farenheit is to be used.
@@ -21,4 +21,4 @@ input Height and Diameter of pot, to later use calculator on main window.
 
 5. Test Kettle setup(s):
 Press the Car symbol (auto temperature regulation)
-Test the setup with water in the pot and the heater being controlled.
+Test the setup with water in the kettle and the heater being controlled.
