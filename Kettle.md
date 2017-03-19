@@ -5,4 +5,4 @@ To setup Press the wrench symbol on mid-screen, select hardware that is to be us
 Choose Control logic:
 if you do not know about this, use PIDlogic with default values this works well. 
 
-input Height and Diameter of pot, this enables the use of the calculator on main window.
+input Height and Diameter of the kettle, this enables the use of the calculator on main screen.
