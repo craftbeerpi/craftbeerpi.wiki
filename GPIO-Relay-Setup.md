@@ -1,21 +1,27 @@
 GPIOs from the Reaspberry pi is used for controlling relays, these can be mechanical relays or SSR (Solid State Relays).
-Both types is DC controlled from the PIO.
+Both types is DC controlled by the PIOs from the Reaspberry pi.
 
-Note:
-SSR relay can ONLY control an AC (Mains) voltage. (SSR have advantages in power handling 48A/230VAC etc.)
-mechanical relays control both AC and DC voltages.(10-12A/230VAC is common)
+Notes on relays:
+### SSR relay 
+* ONLY control an AC (Mains) voltage.
+* SSR have advantages in power handling 48A/230VAC etc.
+* SSR needs a heatsink mounted on the SSR for the heater, to prevent it from getting too hot. 
 
-Both can be used to control mains voltage to a heater, motor or agitator etc.
+### Mechanical relays 
+* control both AC and DC voltages.
+* typical spec. 10 to 16A/230VAC
 
-The purpose of controlling the relays is that they control the devices needed to maintain a brew.
+Both relay types can be used to control mains voltage to a heater, motor or agitator etc.
+
+The purpose of controlling the relays is to control the devices needed to maintain a brew.
 Heater, Agitator, pump, cooler etc.
 
 The relay or SSR is also used to isolate Mains voltages from the Raspberry PI.
 
 Caution:
 Mains is dangerous
-* when working on wiring, disconnect mains
+* when working on wiring, always disconnect mains
 * take care not to touch mains signals
-* make sure circuit stays dry
+* make sure all circuits stays dry
 * secure high voltage lines/cables
 * remember water is conductive with mains
