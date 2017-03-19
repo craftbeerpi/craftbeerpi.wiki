@@ -27,4 +27,4 @@ The SSR/relay also function as isolation between Mains voltage and the Raspberry
 * take care not to touch mains signals
 * make sure all circuits stays dry
 * secure high voltage lines/cables
-* remember water is conductive with mains
+* remember water is conductive (mains)
