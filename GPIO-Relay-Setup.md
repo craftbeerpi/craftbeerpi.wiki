@@ -1,7 +1,6 @@
 GPIOs from the Reaspberry pi is used for controlling relays, these can be mechanical relays or SSR (Solid State Relays).
 Both types is DC controlled by the PIOs from the Reaspberry pi.
 
-Notes on relays:
 ### SSR relay 
 * PIO can directly control the SSR
 * ONLY control an AC (Mains) voltage.
