@@ -11,4 +11,5 @@ CraftbeerPi uses DS18B20 thermometer sensors. Upto 3 pcs. is supported.
 It uses one GPIO on the Raspberry PI to send/recieve data serially to/from the temperature sensors.
 
 These sensors is usually mounted inside a thermowell mounted in the kettle.
+ [(Thermowell example)](https://www.aliexpress.com/item/UST028-NPT-1-2-Thermowell-Immersion-Sleeve-Pocket-Stainless-Steel-304-for-Max-8mm-OD-Wire/32695736495.html?shortkey=VNr63Uvm&addresstype=600)
 In case fermenting mode is used, it is mounted in the fermenter or fridge.
