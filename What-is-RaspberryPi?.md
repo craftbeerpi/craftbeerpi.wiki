@@ -1,5 +1,6 @@
 Raspberry PI is a brewing and fermentation controller, based on Raspberry pi running linux.
-With suitable extension hardware to control heater/thermometer up to 3 kettle setups.
+With suitable extension hardware it can control upto 3 heater/thermometer kettle setups.
+
 Several regulation schemes available for controlling temperature.
 
 Features:
