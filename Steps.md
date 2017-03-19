@@ -1,4 +1,4 @@
-On the left is the steps menu.
+On the left is the steps menu, it is used for making the brew sequence of temperatures and duration (time) it needs to be held.
 
 [Start/Stop/Wrench] icons are available:
 
