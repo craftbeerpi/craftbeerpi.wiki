@@ -12,3 +12,5 @@ Buzzer activation
 1. starting sequence
 2. Next step in sequence
 3. Stopping sequence
+
+Note: Raspberry PI GPIO usually can't drive a Buzzer directly, a driver/transistor is needed.
