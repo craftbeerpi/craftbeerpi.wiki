@@ -9,6 +9,6 @@ Features:
 - open to extend 
 - brewing and fermentation controller
 - global dynamic and active community
-- IOS application available
-- Highly customizable 
+- IOS application available, for controlling Raspberry via Iphone or Ipad (WLAN).
+- Highly customizable
 
