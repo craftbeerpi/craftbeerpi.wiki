@@ -18,4 +18,5 @@ supplied will flow. This will lead to permanent damage of the raspberry PI.
 ## Notes on wires to be used (user feedback)
 
 GPIO signal wires :0.25 and 0.5mm stranded is usable.
+
 Power cables:  Use 1mm^2 or bigger stranded cable for pumps/heater and things that are protected by a 10A fuse or less.(mains)
