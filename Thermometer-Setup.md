@@ -1,10 +1,3 @@
-# Sensor errors
-
-* 0   = data line or GND missing. Check connection
-* 85  = internal sensor error. Maybe the cable is too long
-* -127 = No supply voltage. Missing VSS
-
-
 ## Temperature Sensor placement / type
 
 CraftbeerPi uses DS18B20 thermometer sensors. Upto 3 of these sensors is supported.
@@ -14,3 +7,9 @@ Note that a pull-up resistor is required, on the data/PIO line.
 These sensors is usually mounted inside a thermowell mounted in the kettle.
  [(Thermowell example)](https://www.aliexpress.com/item/UST028-NPT-1-2-Thermowell-Immersion-Sleeve-Pocket-Stainless-Steel-304-for-Max-8mm-OD-Wire/32695736495.html?shortkey=VNr63Uvm&addresstype=600)
 In case fermenting mode is used, it is mounted in the fermenter or fridge.
+
+## Sensor error codes
+
+* 0   = data line or GND missing. Check connection
+* 85  = internal sensor error. Maybe the cable is too long
+* -127 = No supply voltage. Missing VSS
