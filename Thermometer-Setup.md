@@ -10,6 +10,8 @@ In case fermenting mode is used, it is mounted in the fermenter or fridge.
 
 Note that thermal grease in the thermowell will help to qucikly let temperaure changes in the kettle to be detected, so this makes the regulation better/faster.
 
+Avoid any air between the sensor and the liquid you want to measure on.(Better regulation)
+
 ## Sensor error codes
 
 * 0   = data line or GND missing. Check connection
