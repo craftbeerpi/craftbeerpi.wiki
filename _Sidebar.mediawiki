@@ -17,6 +17,7 @@
 ** [[Steps]]
 ** [[Additional Hardware]]
 ** [[Import Recipes from Kleiner Brauhefer]]
+** [[Remote interface of CBP]]
 * [[Release Notes]]
 * [[Trouble Shooting]]
 * [[Extending CraftBeerPI]]
