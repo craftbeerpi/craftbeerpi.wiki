@@ -11,6 +11,10 @@ Features:
 - different hardware connection types like direct gpio, wifi Socket, USB socket
 - open to extend 
 - brewing and fermentation controller
+- Flexible brew steps
+- Recipe book
+- Temperature chart for each kettle
 - global dynamic and active community
 - IOS APP available, for controlling Raspberry via Iphone or Ipad (WLAN).(from the APP store)
 - Highly customizable
+- Free!
