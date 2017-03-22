@@ -1,0 +1,19 @@
+For controlling CraftBeerPI over WLAN:
+
+IOS: use the CraftBeerPI APP from the APP store
+
+---
+
+For using any browser on you're local network:
+
+Because CraftBeerpi works as a web-server at port 5000, if you know the local IP adress you can log onto it from any browser.
+
+ETC.
+
+On the RaspBerryPI write the following command in a Terminal window
+
+`ifconfig -a`
+From this find the local IP adress: 192.168.1.110
+
+In any browser on local network, just use
+`192.168.1.110:5000`
