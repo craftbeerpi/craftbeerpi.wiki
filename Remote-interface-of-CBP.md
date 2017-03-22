@@ -1,11 +1,10 @@
-For controlling CraftBeerPI over WLAN:
-
-### IOS:
-use the CraftBeerPI APP from the APP store
+### IOS: (control over WLAN)
+use the CraftBeerPI APP from the APP store [Link](http://web.craftbeerpi.com/ios/)
 
 ---
 
 ## using any browser on you're local network to control CBP
+(over WLAN or LAN)
 
 Because CraftBeerpi works as a web-server at port 5000, if you know the local IP address you can log onto it from any browser.
 
