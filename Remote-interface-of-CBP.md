@@ -1,11 +1,11 @@
 For controlling CraftBeerPI over WLAN:
 
-###IOS:
+### IOS:
 use the CraftBeerPI APP from the APP store
 
 ---
 
-## using any browser on you're local network:
+## using any browser on you're local network
 
 Because CraftBeerpi works as a web-server at port 5000, if you know the local IP address you can log onto it from any browser.
 
