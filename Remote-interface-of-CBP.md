@@ -20,3 +20,9 @@ In any browser on local network, just use
 `192.168.1.110:5000`
 
 Several users use tablets in their setup to control CBP over WLAN, with a cool screen with touch capability.
+
+### Kiosk mode
+
+When using remote interface via a browser, there is ways to make the browser less visible.
+
+This is called kiosk mode.
