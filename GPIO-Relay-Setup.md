@@ -18,8 +18,9 @@ Both types is DC controlled by the PIOs from the Reaspberry pi.
 
 Both relay types can be used to control mains voltage to a heater, motor or agitator etc.
 
-The purpose of controlling the relays is to control the devices needed to maintain a brew.
-Heater, Agitator, pump, cooler etc.
+The purpose of controlling the relays is to control the devices needed to maintain a brew, and keep a constant temperature set as target. The regulation try to predict temperature so it is as precise as possible.
+ 
+Relays can also be used to control : Heater, Agitator, pump, cooler etc.
 
 The SSR/relay also function as isolation between Mains voltage and the Raspberry PI.
 
