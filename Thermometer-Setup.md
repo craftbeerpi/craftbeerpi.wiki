@@ -1,6 +1,6 @@
 ## Temperature Sensor placement / type
 
-CraftbeerPi uses DS18B20 thermometer sensors. Upto 4 of these sensors is supported.
+CraftbeerPi uses DS1820/DS18B20/DS18S20 thermometer sensors. Upto 4 of these sensors is supported.
 It uses one GPIO on the Raspberry PI to read the temperature sensors.
 Note that a pull-up resistor is required, on the data/PIO line. The sensor have three terminals Supply 3.3 volt, Ground, and data line.
 
