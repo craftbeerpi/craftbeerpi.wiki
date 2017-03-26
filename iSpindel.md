@@ -1,5 +1,5 @@
 # Configure client "iSpindle" (iSpindel: firmware 4+, CBP 2.2+) to send data to CBP:
-Assuming your CBP is already installed and configured  (git clone -b hydrometer https://github.com/Manuel83/craftbeerpi.git)
+Assuming your CBP is already installed and configured  with **hydrometer branch** (git clone -b hydrometer https://github.com/Manuel83/craftbeerpi.git)
 
 1. Set iSpindel  in configuration mode (press reset).
 1. Select CBP as a backend.  
