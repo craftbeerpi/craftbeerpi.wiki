@@ -25,7 +25,7 @@ Assuming your CBP is already installed and configured  (git clone -b hydrometer 
 # How to configure CBP :
 1. Open CBP web interface (http://IP:5000)
 1. Select "fermentation" tab and select "+"
-1. In "fermenter  configuration" window give name and select your iSpindlel from "hydrometer" section.
+1. In "fermenter  configuration" window give name and select your iSpindel from "hydrometer" section.
 
 # iSpidel location:
 https://github.com/universam1/iSpindel/blob/master/index.md
