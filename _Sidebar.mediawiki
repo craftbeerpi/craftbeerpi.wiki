@@ -15,6 +15,7 @@
 ** [[Dashboard]]
 ** [[Kettle]]
 ** [[Steps]]
+** [[iSpindel]]
 ** [[Additional Hardware]]
 ** [[Import Recipes from Kleiner Brauhefer]]
 ** [[Remote interface of CBP]]
