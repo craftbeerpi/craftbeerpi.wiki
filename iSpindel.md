@@ -27,7 +27,7 @@ Assuming your CBP is already installed and configured  (git clone -b hydrometer 
 1. Select "fermentation" tab and select "+"
 1. In "fermenter  configuration" window give name and select your iSpindel from "hydrometer" section.
 
-# How to configure graphs CBP:
+# How to configure fermentation graphs in CBP (Temperature, Battery, Plato (calculated from tilt)):
 (NEED HELP HERE)
 
 # iSpindel location:
