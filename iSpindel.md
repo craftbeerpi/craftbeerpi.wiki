@@ -27,4 +27,5 @@ Assuming your CBP is already installed and configured  (git clone -b hydrometer 
 1. Select "fermentation" tab and select "+"
 1. In "fermenter  configuration" window give name and select your iSpindlel from "hydrometer" section.
 
-
+# iSpidel location:
+https://github.com/universam1/iSpindel/blob/master/index.md
