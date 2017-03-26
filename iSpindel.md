@@ -22,7 +22,7 @@ Assuming your CBP is already installed and configured  (git clone -b hydrometer 
 >     Content-Length: 86
 
 
-# How to configure CBP :
+# How to configure CBP - simple info fermentation page with last values :
 1. Open CBP web interface (http://IP:5000)
 1. Select "fermentation" tab and select "+"
 1. In "fermenter  configuration" window give name and select your iSpindel from "hydrometer" section.
