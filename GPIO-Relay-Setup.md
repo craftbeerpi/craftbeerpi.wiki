@@ -24,6 +24,8 @@ Relays can also be used to control : Heater, Agitator, pump, cooler etc.
 
 The SSR/relay also function as isolation between Mains voltage and the Raspberry PI.
 
+Note: If you want to avoid using Relay or SSR look at the "Gembird" section in the wiki menu.
+
 ### Power / current you need
 If you have a 2000 Watt heater, and the mains voltage in you're country is 230V AC.
 Then the current the heater need is 2000W / 230V AC = 8.7 Ampere
