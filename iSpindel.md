@@ -12,7 +12,7 @@ Assuming your CBP is already installed and configured  with **hydrometer branch*
 # How to check if connection CBP <-> iSpindel is working:
 1. Connect to Raspberry running CBP, using ssl , navigate to folder ~/craftbeerpi/log and search for file named  `S_1.templog`. If it is there, connectivity is good.
 1. Check if there are regular updates using `tail -f ./S_1.templog` 
-1. Connect with serial/USB to your iSpindle and check for serial logs which look like this:
+1. Connect with serial/USB to your iSpindle and check serial output using arduino "serial monitor" or "putty" configured for COMX:
 >     calling DTCraftbeepPi 
 >     genericHTTP: posting
 >     POST /api/hydrometer/v1/data HTTP/1.1
