@@ -30,6 +30,8 @@ Assuming your CBP is already installed and configured  with **hydrometer branch*
 
 # How to configure fermentation graphs in CBP (Temperature, Battery, Plato (calculated from tilt)):
 (NEED HELP HERE)
+So far only available is: 
+https://github.com/universam1/iSpindel/issues/3#issuecomment-264492636
 
 # iSpindel location:
 https://github.com/universam1/iSpindel/blob/master/index.md
