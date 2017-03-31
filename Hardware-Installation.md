@@ -1,6 +1,6 @@
 ### Raspberry PI GPIO basic specifications
 
-GPIO ports on the Raspberry PI is used for control signals for Craftbeer PI.
+GPIO ports on the Raspberry PI is used for control signals for Craftbeer PI, the voltage levels from the PI is 0V or 3.3V.
 
 GPIO source or sink 2 to 16 mA (programmable in 2mA steps)
 
