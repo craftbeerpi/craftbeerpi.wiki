@@ -1,4 +1,4 @@
-### IOS: (control over WLAN)
+### IOS: (control over WLAN via Ipad or Iphone)
 use the CraftBeerPI APP from the APP store [Link](http://web.craftbeerpi.com/ios/)
 
 ---
