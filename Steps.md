@@ -27,6 +27,6 @@ At this point the heater activates again and when 77 DEG is reached, it holds fo
 Then the sequence stops.
 
 There is also an option to import local sequences via the Yellow "arrow up" symbol, or import via xml.
-Note these recopies needs to be edited and checked so you're kettle name is used.
+Note these recepies needs to be edited and checked so you're kettle name is used.(otherwise noting happens when you start the steps)
 
 Note the buzzer (if used) gives a signal at start sequence, new step and stop sequence
