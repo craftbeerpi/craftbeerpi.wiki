@@ -1,5 +1,11 @@
 Best information on subject so far:
 
+The Pulse With Modulation (regulate % power on heater), it can be manually added to CBP2.2
+and is expected to be part of CBP version 3.0
+
+Because this regulation involves constant on/off cycles, it is not suitable for mechanical relays.
+However Sold State Relays is fine for this purpose.
+
 Wherever you have your CBP file installed you will have to add 2 things. 
 
 * The first thing is really easy..navigate to the CBP folder and select brewapp/base/automatic/init.py. 
