@@ -10,3 +10,5 @@ The problem is, that after overshooting the setpoint, it has to wait until the t
 The results will be saved to a file named pidparams.txt in the craftbeerpi working directory (usually: craftbeerpi/pidparams.txt)
 
 Use different sets of PID values depending on how many liters you are regulating on, and the sensor/kettele setup.
+
+so if you use sometimes 20Liters, and sometimes 50 liters then just use/enter two different sets of PID vlaues created by using pid_autotune.
