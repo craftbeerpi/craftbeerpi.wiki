@@ -7,7 +7,7 @@ Because this regulation involves constant on/off cycles.
 
 Wherever you have your CBP file installed you will have to add 2 things. 
 
-* navigate to the CBP folder and select brewapp/base/automatic/__init__.py 
+* navigate to the CBP folder and select "brewapp/base/automatic/__init__.py"
 
 Within that __init__.py file you will just have to add 1 line at the bottom "import pwmstep" save the file. 
 * next you are going to have to make a new file at brewapp/base/automatic/pwmstep.py. 
