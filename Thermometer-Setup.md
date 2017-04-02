@@ -13,6 +13,8 @@ Note that thermal grease in the thermowell will help to qucikly let temperaure c
 
 Avoid any air between the sensor and the liquid you want to measure on.(Better regulation)
 
+Note: Do not leave the offset blank, set it to 0. (if not the temperature might not be displayed)
+
 ## Sensor error codes
 
 * 0   = data line or GND missing. Check connection
