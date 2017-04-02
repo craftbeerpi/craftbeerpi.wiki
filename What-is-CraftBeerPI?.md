@@ -1,4 +1,4 @@
-CraftBeerPI is a brewing and fermentation controller, based on Raspberry pi running linux Debian.
+CraftBeerPI is a brewing and fermentation controller, based on Raspberry pi running linux Debian ([RASPBIAN JESSIE WITH PIXEL](https://www.raspberrypi.org/downloads/raspbian/)).
 With suitable extension hardware it can control upto 3 heater/thermometer kettle setups.
 
 Several regulation schemes is available for controlling temperature (PID & others), and the ability to make mashing steps with desired temperature and time (duration). 
