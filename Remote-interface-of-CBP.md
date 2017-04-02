@@ -8,7 +8,7 @@ use the CraftBeerPI APP from the APP store [Link](http://web.craftbeerpi.com/ios
 
 Because CraftBeerpi works as a web-server at port 5000, if you know the local IP address you can log onto it from any browser.
 
-The easy way to find local IP adress is to click on the network arrow-up-down symbol on top of the Rasbarian maninscreen.
+The easy way to find local IP adress is to click on the network arrow-up-down symbol on top of the Rasbarian mainscreen.
 
 The terminial way: 
 
