@@ -8,9 +8,9 @@ However Sold State Relays is fine for this purpose.
 
 Wherever you have your CBP file installed you will have to add 2 things. 
 
-* The first thing is really easy..navigate to the CBP folder and select brewapp/base/automatic/init.py. 
+* The first thing is really easy..navigate to the CBP folder and select brewapp/base/automatic/__init__.py 
 
-Within that init.py file you will just have to add 1 line at the bottom "import pwmstep" save the file. 
+Within that __init__.py file you will just have to add 1 line at the bottom "import pwmstep" save the file. 
 * next you are going to have to make a new file at brewapp/base/automatic/pwmstep.py. 
 
 * Navigate to the brewapp/base/automatic and right click and say "new file". 
