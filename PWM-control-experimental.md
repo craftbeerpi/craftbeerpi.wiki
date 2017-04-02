@@ -15,7 +15,7 @@ Within that `__init__.py` file you will just have to add 1 line at the bottom `i
 * Navigate to the `brewapp/base/automatic` and right click and say "new file". 
 Name that file `pwmstep.py`
 
-* Now go to https://github.com/.../brewapp/base/automatic/pwmstep.py copy that whole code (57lines) and just paste it into the new file you just made. ([link](https://github.com/Ph03n1X1/craftbeerpi/blob/45bc3ae2e056637aba8dfb7c911fb26b4b325fb1/brewapp/base/automatic/pwmstep.py))
+* Now go to `https://github.com/.../brewapp/base/automatic/pwmstep.py` copy that whole code (57lines) and just paste it into the new file you just made. ([link](https://github.com/Ph03n1X1/craftbeerpi/blob/45bc3ae2e056637aba8dfb7c911fb26b4b325fb1/brewapp/base/automatic/pwmstep.py))
 
 * Save it. 
 
