@@ -9,8 +9,8 @@ This can take up to an hour or more (depending on the individual hardware setup 
 
 The problem is, that after overshooting the setpoint, it has to wait until the temperature drops below the setpoint which usually takes some time.
 
-The results will be saved to a file named pidparams.txt in the craftbeerpi working directory (usually: craftbeerpi/pidparams.txt)
+The results will be saved to a file named pidparams.txt in the craftbeerpi working directory (usually: `craftbeerpi/pidparams.txt`)
 
 Use different sets of PID values depending on how many liters you are regulating on, and the sensor/kettele setup.
 
-so if you use sometimes 20 Liters, and sometimes 50 liters then just use/enter two different sets of PID vlaues created by using pid_autotune.
+so if you use sometimes 20 Liters, and sometimes 50 liters then just use/enter two different sets of PID vlaue sets created by using pid_autotune once before.
