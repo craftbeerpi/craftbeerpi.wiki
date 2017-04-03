@@ -15,10 +15,10 @@ The terminial way:
 On the RaspBerryPI write the following command in a Terminal window
 
 `ifconfig -a`
-From this find the local IP adress: 192.168.1.110
+From this find the local IP adress: 192.168.1.110 (just an example)
 
 In any browser on local network, just use
-`192.168.1.110:5000`
+`192.168.1.110:5000` (example)
 
 Several users use tablets in their setup to control CBP over WLAN, with a cool screen with touch capability.
 
