@@ -5,7 +5,10 @@ You can autotune your system following these steps:
 * Select pid_autotune logic as automatic logic for your kettle (in kettle setup)
 Set a temperature setpoint. Usually something between 50C to 60C works well.
 
-* Enable automatic control 
+* Add the amount of water you usually use
+* turn on pump if you use it
+
+* Enable automatic control (the Car symbol)
 * Wait until the autotune logic disables automatic control itself.
 
 This can take up to an hour or more (depending on the individual hardware setup and the setpoint temperature), because the autotune logic tries to oscillate around the setpoint. 
@@ -17,6 +20,8 @@ The results will be saved to a file named pidparams.txt in the craftbeerpi worki
 Use different sets of PID values depending on how many liters you are regulating on, and the sensor/kettele setup.
 
 so if you use sometimes 20 Liters, and sometimes 50 liters then just use/enter two different sets of PID vlaue sets created by using pid_autotune once before.
+
+These values can be entered into PIDcontol at a later time. 
 
 example of pidparams.txt file:
 
