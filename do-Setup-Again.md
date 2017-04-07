@@ -4,4 +4,4 @@ In Configuration -> Configuration
 
 Set the below option to "Yes", then in browser re-enter http://localhost:5000
 
-SETUP	No	Show Setup dialog? 
+`SETUP	    No	    Show Setup dialog?` 
