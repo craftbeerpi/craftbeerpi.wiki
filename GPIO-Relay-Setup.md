@@ -37,3 +37,4 @@ Then the current the heater need is 2000W / 230V AC = 8.7 Ampere
 * make sure all circuits stays dry
 * secure high voltage lines/cables
 * remember water is conductive (mains)
+* Use a circuit breaker in you're setup
