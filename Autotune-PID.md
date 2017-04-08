@@ -1,6 +1,6 @@
 You can autotune your system following these steps:
 
-* First set the folder permission of /home/pi/craftbeerpi to 777 (chmod)
+* First set the folder permission of /home/pi/craftbeerpi to 777 (chmod) (this is to allow a file to be written later)
 
 * Select pid_autotune logic as automatic logic for your kettle (in kettle setup)
 Set a temperature setpoint. Usually something between 50C to 60C works well.
