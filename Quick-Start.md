@@ -14,8 +14,9 @@ Be specific with naming, this makes it easier later.(do NOT use blank names)
 Press the wrench symbol on mid-screen to setup kettle, select hardware that is to be used together.
 Thermometer, Heater, Agitator/pump
 
-Choose Control logic, if you do not know use PIDlogic with default values , this works well.
+Choose Control logic: recommended is PIDAutotuneLogic with default values , this works well.
 input Height and Diameter of pot, to later use calculator on main window.
+[PIDAutotuneLogic default values : 100% ; 100% ; 30 sec]
 
 4. Set target temperature by the cross-hair symbol. (etc. 50 DEG)
 
