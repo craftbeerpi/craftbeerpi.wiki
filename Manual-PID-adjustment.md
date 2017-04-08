@@ -1,6 +1,4 @@
-Some usefull information can be fonud here rgd. Manuel adjustment of PID values [link](http://www.homebrewtalk.com/showthread.php?t=174020)
-
-* Text copied in here:
+_This tutorial was originally written by CodeRage in the [homebrewtalk forum](http://www.homebrewtalk.com/showthread.php?t=174020)._
 
 Auto tune doesn't always work or is fickle, manually tuning can be a daunting task. let's see if we can crash course yah in the fine art of PID tuning.
 
@@ -10,7 +8,7 @@ Proportion is a proportion of the error so with an error of 60 and a P of 100 (%
 
 So test run that with some test water. (I and D = 1).
 
-You will see it may over shoot or it may not get to the set point. If it doesnt get to the setpoint, bump the P up some. You want some over shoot at this point.
+You will see it may over shoot or it may not get to the set point. If it doesn't get to the setpoint, bump the P up some. You want some over shoot at this point.
 
 Next let it all cool down a bit.
 
