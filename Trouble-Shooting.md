@@ -25,8 +25,8 @@ Do not leave the offset blank, set it to 0
 On the raspberry in: /boot/config.txt
 
 The following lines need to be present, if not add them manually.
-(It can happen that the config.txt is damaged, or replaced unintentionally)
-(It means that the GPIO used is GPIO04)
+
+(It can happen that the config.txt is damaged, or replaced unintentionally, It means that the GPIO used is GPIO04)
 
 `# CraftBeerPi 1-wire support`
 
