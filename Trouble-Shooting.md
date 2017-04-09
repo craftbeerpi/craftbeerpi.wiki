@@ -28,4 +28,5 @@ The following lines need to be present, if not add them manually.
 (It can happen that the config.txt is damaged, or replaced unintentionally)
 
 `# CraftBeerPi 1-wire support`
+
 `dtoverlay=w1-gpio,gpiopin=4,pullup=on `
