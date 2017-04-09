@@ -20,7 +20,7 @@ in Hardware setup for temperature probes:
 Do not leave the offset blank, set it to 0
 
 ***
-## Temperature sensors not shown/recodnized 
+## Temperature sensors not shown/recognized 
 
 On the raspberry in: /boot/config.txt
 
