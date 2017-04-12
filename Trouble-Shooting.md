@@ -20,7 +20,7 @@ in Hardware setup for temperature probes:
 Do not leave the offset blank, set it to 0
 
 ***
-## Temperature sensors not shown/recognized 
+### Temperature sensors not shown/recognized 
 
 On the raspberry in: /boot/config.txt
 
@@ -31,3 +31,12 @@ The following lines need to be present, if not add them manually.
 `# CraftBeerPi 1-wire support`
 
 `dtoverlay=w1-gpio,gpiopin=4,pullup=on `
+
+
+### Check if Temperature sensors is recognized by Raspberry
+
+Check if the temperature sensors are found by the Raspberry Pi OS. 
+
+For each sensor a folder get created under `/sys/bus/w1/devices` on the Raspberry Pi.
+The folder name is the sensor id.
+
