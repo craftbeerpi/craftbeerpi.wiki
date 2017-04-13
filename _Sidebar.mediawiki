@@ -25,7 +25,3 @@
 ** [[Remote interface of CBP]]
 * [[Release Notes]]
 * [[Trouble Shooting]]
-* [[Extending CraftBeerPI]]
-* [[Custom Brew Automatic]]
-* [[Custom Hardware control]]
-* [[Custom Thermomenter]]
