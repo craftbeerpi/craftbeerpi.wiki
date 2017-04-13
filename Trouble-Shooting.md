@@ -32,6 +32,7 @@ The following lines need to be present, if not add them manually.
 
 `dtoverlay=w1-gpio,gpiopin=4,pullup=on `
 
+***
 
 ### Check if Temperature sensors is recognized by Raspberry
 
@@ -39,4 +40,10 @@ Check if the temperature sensors are found by the Raspberry Pi OS.
 
 For each sensor a folder get created under `/sys/bus/w1/devices` on the Raspberry Pi.
 The folder name is the sensor id.
+***
+### In case temperature is not shown (fix database file corrupted)
 
+delete the `craftbeerpi.db` file in the craftbeerpi directory and run install.sh again. 
+Then set up probes up again. 
+
+Sometime the database can be corrupted by trying to assign a temp device that doesn't have a probe assigned to it.
