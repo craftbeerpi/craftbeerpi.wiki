@@ -49,7 +49,9 @@ When working with CHIP GPIO, use the following table for GPIO pins:
 CHIP (Name) | PocketCHIP/CHIP Pro Name | CHIP Key 
 
 TWI1-SDA | KPD-I2C-SDA | U13_9 
+
 TWI1-SCK | KPD-I2C-SCL | U13_11
+
 LCD-D2 | UART2-TX | U13_17
 PWM0 | PWM0 | U13_18
 PWM1 | PWM1 | EINT13
