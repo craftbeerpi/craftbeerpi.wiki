@@ -14,3 +14,4 @@ Buzzer activation
 3. Stopping sequence
 
 Note: Raspberry PI GPIO usually can't drive a Buzzer directly, a driver/transistor is needed.
+(buzzer typical current usage around 30-40 mA while active)
