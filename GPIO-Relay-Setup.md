@@ -3,10 +3,11 @@ Both type of relays is DC controlled by the PIOs from the Reaspberry pi.
 
 ### SSR relay 
 * PIO can directly control the SSR
-* ONLY control an AC (Mains) voltage.
+* ONLY control an AC (Mains) voltage
 * SSR have advantages in power handling 40A/230VAC etc.
 * SSR needs a heatsink mounted on the SSR for the heater, to prevent it from getting too hot. 
 * SSR have in general a LED on the relay that light up, when SSR is activated.
+* example of SSR with heatsink https://www.amazon.com/DC-AC-Solid-State-Relay-Heatsink/dp/B005K2IXHU
 
 ### Mechanical relays 
 * PIO can not directly control the Relay, a driver IC or transistor must be used. (ULM2803 etc.)
@@ -14,6 +15,7 @@ Both type of relays is DC controlled by the PIOs from the Reaspberry pi.
 * Addon boards usually have an opto coupler and a transistor to drive the relay. 
 * control both AC and DC voltages.
 * typical spec. 10A to 16A/230VAC
+* example of relay board 10A/250V https://www.sainsmart.com/arduino-pro-mini.html
 
 
 Both relay types can be used to control mains voltage to a heater, motor or agitator etc.
