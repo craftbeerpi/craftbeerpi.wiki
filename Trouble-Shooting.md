@@ -15,9 +15,9 @@ now refresh the browser with CBP. (press F5)
 
 You can do this in a terminal window, but also via the file explorer.
 ***
-### temperature is not be displayed
+### temperature is not displayed
 in Hardware setup for temperature probes:
-Do not leave the offset blank, set it to 0
+Do not leave the offset blank, set it to 0. (if left blank it prevent proper operation) 
 
 ***
 ### Temperature sensors not shown/recognized 
