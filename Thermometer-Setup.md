@@ -2,8 +2,11 @@
 
 CraftbeerPi uses DS1820/DS18B20/DS18S20 thermometer sensors. Several sensors is supported.
 It uses one GPIO on the Raspberry PI to read the temperature sensors.
-Note that a pull-up resistor is required, on the data/PIO line. The sensor have three terminals: 
-Supply 3.3 voltage, Ground, and data line.
+Note that a pull-up resistor is required, on the data/PIO line. 
+The sensor have three terminals: 
+* Supply voltage : 3.3 V (usually RED wire color)
+* data line              (usually WHITE or YELLOW wire color)
+* Ground                 (usually BLACK wire color)
 
 These sensors is usually mounted inside a thermowell mounted in the kettle.
  [(Thermowell example)](https://www.aliexpress.com/item/UST028-NPT-1-2-Thermowell-Immersion-Sleeve-Pocket-Stainless-Steel-304-for-Max-8mm-OD-Wire/32695736495.html?shortkey=VNr63Uvm&addresstype=600)
