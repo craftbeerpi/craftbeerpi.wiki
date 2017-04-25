@@ -1,18 +1,21 @@
 ## Temperature Sensor placement / type
 
-CraftbeerPi uses DS1820/DS18B20/DS18S20 thermometer sensors. Several sensors is supported.
-It uses one GPIO on the Raspberry PI to read the temperature sensors.
-Note that a pull-up resistor is required, on the data/PIO line. 
+CraftbeerPi uses DS1820/DS18B20/DS18S20 thermometer sensors. 
+
+Several sensors is supported, upto 10 can be shown on the control window.
+
 The sensor have three terminals: 
-* Supply voltage : 3.3 V (usually RED wire color)
-* data line              (usually WHITE or YELLOW wire color)
-* Ground                 (usually BLACK wire color)
+* 1. Supply voltage : 3.3 V (usually RED wire color)
+* 2. DQ: data line          (usually WHITE or YELLOW wire color)
+* 3. Ground                 (usually BLACK wire color)
+
+A 4K7 pull-up resistor is required, from 3.3V to the DQ : data line. 
+
+The Raspberry PI uses GPIO4 , for the data bus for the temperature sensors. (For CHIP, LCD-D2 is used.)
 
 These sensors is usually mounted inside a thermowell mounted in the kettle.
  [(Thermowell example)](https://www.aliexpress.com/item/UST028-NPT-1-2-Thermowell-Immersion-Sleeve-Pocket-Stainless-Steel-304-for-Max-8mm-OD-Wire/32695736495.html?shortkey=VNr63Uvm&addresstype=600)
 In case fermenting mode is used, it is mounted in the fermenter or fridge.
-
-GPIO04 is used for this function, on the official connection board. For CHIP, LCD-D2 is used.
 
 Note that thermal grease in the thermowell will help to qucikly let temperaure changes in the kettle to be detected, so this makes the regulation better/faster.
 
