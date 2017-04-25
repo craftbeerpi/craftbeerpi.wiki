@@ -47,3 +47,7 @@ delete the `craftbeerpi.db` file in the craftbeerpi directory and run install.sh
 Then set up probes up again. 
 
 Sometime the database can be corrupted by trying to assign a temp device that doesn't have a probe assigned to it.
+
+## steps not working correctly
+
+User input (not confirmed): don't have åäö in steps. I noticed that the script has some bugs in handling some special characters.
