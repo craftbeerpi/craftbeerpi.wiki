@@ -27,3 +27,4 @@ Several users use tablets in their setup to control CBP over WLAN, with a cool s
 When using remote interface via a browser, there is ways to make the browser less visible.
 
 This is called kiosk mode.
+A tutorial video can be found https://www.youtube.com/watch?v=QDgjEj4sOMQ
