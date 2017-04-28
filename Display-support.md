@@ -4,3 +4,6 @@ Display is supported via I2C pins coming from the Raspberry.
 
 More information on Display connectivity to Raspberry PI:
 [Link](http://www.raspberrypi-spy.co.uk/2015/05/using-an-i2c-enabled-lcd-screen-with-the-raspberry-pi/)
+
+How to enable I2C on the Raspberry (for the display)
+[link](http://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/)
