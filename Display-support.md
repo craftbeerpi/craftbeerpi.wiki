@@ -1,9 +1,13 @@
 Display is supported via I2C pins coming from the Raspberry.
 
-(the current LCD driver supports the PCF8574 chip as used by the Sainsmart I2C LCD board)
+Example of supported display : 2004 20X4 Character LCD Display
+[Display link](http://www.ebay.com/itm/172403282443?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT)
+
+How to enable I2C on the Raspberry (for the display)
+[link](http://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/)
 
 More information on Display connectivity to Raspberry PI:
 [Link](http://www.raspberrypi-spy.co.uk/2015/05/using-an-i2c-enabled-lcd-screen-with-the-raspberry-pi/)
 
-How to enable I2C on the Raspberry (for the display)
-[link](http://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/)
+Note:
+the current LCD driver supports the PCF8574 chip as used by the Sainsmart I2C LCD board
