@@ -17,7 +17,7 @@
 ** [[Dashboard]]
 ** [[Kettle]]
 *** [[Autotune PID]]
-*** [[PWM control Expermental]]
+*** [[PWM control Experimental ]]
 *** [[Manual PID adjustment]]
 ** [[Steps]]
 ** [[iSpindel]]
