@@ -14,6 +14,12 @@ Apply for: CraftBeer2.2
 now refresh the browser with CBP. (press F5)
 
 You can do this in a terminal window, but also via the file explorer.
+
+You can also do this automated on every reboot of the raspberry:
+Edit the /etc/rc.local file (sudo nano /etc/rc.local) and insert before "exit 0" following line:
+
+sudo rm /home/pi/craftbeerpi/log/*.templog
+
 ***
 ### temperature is not displayed
 in Hardware setup for temperature probes:
