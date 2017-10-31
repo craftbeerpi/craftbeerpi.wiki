@@ -9,7 +9,7 @@ The sensor have three terminals:
 * 2. DQ: data line          (usually WHITE or YELLOW wire color)
 * 3. Ground                 (usually BLACK wire color)
 
-A 4K7 pull-up resistor is required, from 3.3V to the DQ : data line. 
+A 4,7 kilo ohm pull-up resistor is required, from 3.3V to the DQ : data line. 
 
 The Raspberry PI uses GPIO4 , for the data bus for the temperature sensors. (For CHIP, LCD-D2 is used.)
 
