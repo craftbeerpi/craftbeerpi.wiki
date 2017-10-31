@@ -1,7 +1,7 @@
 ### IOS: (control over WLAN via Ipad or Iphone)
 use the CraftBeerPI APP from the APP store [Link](http://web.craftbeerpi.com/ios/)
 
-Alternatively use any browser via WLAN/LAN (see below)
+###Alternatively use any browser via WLAN/LAN (see below)
 ---
 
 ## using any browser on you're local network to control CBP
