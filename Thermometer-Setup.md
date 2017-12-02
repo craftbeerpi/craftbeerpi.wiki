@@ -5,7 +5,7 @@ CraftbeerPi uses DS1820/DS18B20/DS18S20 thermometer sensors.
 Several sensors is supported, upto 10 can be shown on the control window.
 
 The sensor have three terminals: 
-* 1. Supply voltage : 3.3 V (usually RED wire color)
+* 1. Supply voltage : 5 V  (usually RED wire color)
 * 2. DQ: data line          (usually WHITE or YELLOW wire color)
 * 3. Ground                 (usually BLACK wire color)
 
@@ -17,9 +17,7 @@ These sensors is usually mounted inside a thermowell mounted in the kettle.
  [(Thermowell example)](https://www.aliexpress.com/item/UST028-NPT-1-2-Thermowell-Immersion-Sleeve-Pocket-Stainless-Steel-304-for-Max-8mm-OD-Wire/32695736495.html?shortkey=VNr63Uvm&addresstype=600)
 In case fermenting mode is used, it is mounted in the fermenter or fridge.
 
-Note that thermal grease in the thermowell will help to qucikly let temperaure changes in the kettle to be detected, so this makes the regulation better/faster.
-
-Avoid any air between the sensor and the liquid you want to measure on.(Better regulation)
+Note that thermal grease in the thermowell will help to qucikly let temperaure changes in the kettle to be detected, so this makes the regulation better/faster. But can be omitted.
 
 Note: Do not leave the offset blank, set it to 0. (if not the temperature might not be displayed)
 
@@ -36,5 +34,5 @@ Check if the temperature sensors are found by the Raspberry Pi OS.
 For each sensor a folder get created under /sys/bus/w1/devices on the Raspberry Pi. The folder name is the sensor id.
 This way you can see if the connected sensor(s) work.
 
-Also note: All sensors is connected on the same bus, so if one is defect it can cause all sensors on the bus to fail.
-So test you're sensors one at the time.
+All sensors is connected on the same bus, so if one is defect it can cause all sensors on the bus to fail.
+So test you're sensors one at the time to find a faulty one.
