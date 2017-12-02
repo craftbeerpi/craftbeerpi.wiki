@@ -16,7 +16,8 @@ If this output is shorted to ground (worst case), then as much current as can be
 supplied will flow. This will lead to permanent damage of the raspberry PI.
 
 ## Notes on wires to be used (user feedback)
-
+Signal wires: 
 GPIO signal wires :0.25 and 0.5mm stranded is usable.
+AWG 28 or lower is fine.
 
-Power cables:  Use 1mm^2 or bigger stranded cable for pumps/heater and things that are protected by a 10A fuse or less.(mains)
+Power cables (Mains power):  Use 1mm^2 or bigger stranded cable for pumps/heater and things that are protected by a 10A fuse or less.
