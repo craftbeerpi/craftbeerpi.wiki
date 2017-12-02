@@ -2,6 +2,7 @@ Display is supported via I2C pins coming from the Raspberry.
 
 Example of supported display : 2004 20X4 Character LCD Display
 [Display link](http://www.ebay.com/itm/172403282443?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT)
+
 Make sure you purchase a version with the I2C conversion board included. 
 
 How to enable I2C on the Raspberry (for the display)
