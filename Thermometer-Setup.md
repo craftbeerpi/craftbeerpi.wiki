@@ -19,7 +19,7 @@ In case fermenting mode is used, it is mounted in the fermenter or fridge.
 
 Note that thermal grease in the thermowell will help to qucikly let temperaure changes in the kettle to be detected, so this makes the regulation better/faster. But can be omitted.
 
-Note: Do not leave the offset blank, set it to 0. (if not the temperature might not be displayed)
+Note: In CraftbeerPI , do not leave the offset blank, set it to 0. (if not the temperature may not be displayed)
 
 ## Sensor error codes
 
