@@ -28,3 +28,9 @@ Note: Do not leave the offset blank, set it to 0. (if not the temperature might 
 * 0   = data line or GND missing. Check connection
 * 85  = internal sensor error. Maybe the cable is too long
 * -127 = No supply voltage. Missing VSS
+
+## Check if Temperature sensors is recognized by Raspberry
+
+Check if the temperature sensors are found by the Raspberry Pi OS.
+
+For each sensor a folder get created under /sys/bus/w1/devices on the Raspberry Pi. The folder name is the sensor id.
