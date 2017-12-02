@@ -1,9 +1,3 @@
-### IOS: (control over WLAN via Ipad or Iphone)
-use the CraftBeerPI APP from the APP store [Link](http://web.craftbeerpi.com/ios/)
-
-### Alternatively use any browser via WLAN/LAN (see below)
----
-
 ## using any browser on you're local network to control CBP
 (over WLAN or LAN)
 
@@ -21,7 +15,10 @@ From this find the local IP adress: 192.168.1.110 (just an example)
 In any browser on local network, just use
 `192.168.1.110:5000` (example)
 
-Several users use tablets in their setup to control CBP over WLAN, with a cool screen with touch capability.
+Some users use tablets in their setup to control CBP over WLAN, with a cool screen with touch capability and only power 5V uUSB connected to the tablet.
+
+### IOS: (control over WLAN via Ipad or Iphone)
+use the CraftBeerPI APP from the APP store [Link](http://web.craftbeerpi.com/ios/)
 
 ### Kiosk mode
 
