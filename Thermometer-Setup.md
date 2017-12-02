@@ -29,8 +29,12 @@ Note: Do not leave the offset blank, set it to 0. (if not the temperature might 
 * 85  = internal sensor error. Maybe the cable is too long
 * -127 = No supply voltage. Missing VSS
 
-## Check if Temperature sensors is recognized by Raspberry
+## Check if Temperature sensors is recognized by Raspberry / working.
 
 Check if the temperature sensors are found by the Raspberry Pi OS.
 
 For each sensor a folder get created under /sys/bus/w1/devices on the Raspberry Pi. The folder name is the sensor id.
+This way you can see if the connected sensor(s) work.
+
+Also note: All sensors is connected on the same bus, so if one is defect it can cause all sensors on the bus to fail.
+So test you're sensors one at the time.
