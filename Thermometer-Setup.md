@@ -10,7 +10,7 @@ The sensor have three terminals:
 * 3. Ground                 (usually BLACK wire color)
 
 A 4,7 kilo ohm pull-up resistor is required, from 3.3V to the DQ : data line. 
-![Schematic](https://www.tweaking4all.com/wp-content/uploads/2014/03/ds18b20-normal-power.jpg)
+
 The Raspberry PI uses GPIO4 , for the data bus for the temperature sensors. (For CHIP, LCD-D2 is used.)
 
 These sensors is usually mounted inside a thermowell mounted in the kettle.
