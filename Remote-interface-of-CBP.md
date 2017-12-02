@@ -1,4 +1,4 @@
-## using any browser on you're local network to control CBP
+## using web browser to control CraftBeerPi
 (over WLAN or LAN)
 
 Because CraftBeerpi works as a web-server at port 5000, if you know the local IP address you can log onto it from any browser.
