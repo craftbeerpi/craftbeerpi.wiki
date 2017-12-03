@@ -19,6 +19,10 @@ In case fermenting mode is used, it is mounted in the fermenter or fridge.
 
 Note that thermal grease in the thermowell will help to qucikly let temperature changes in the kettle to be detected, so this makes the regulation better/faster. But can be omitted.
 
+When installing CraftBeerPI it ask if you want to install One-wire support. 
+You must say "yes" for the temperature sensor bus is enabled.
+If you forgot, reinstall CBP or look in troubleshooting section of this wiki. 
+
 Note: In CraftbeerPI , do not leave the offset blank, set it to 0. (if not the temperature may not be displayed)
 
 ## Sensor error codes
