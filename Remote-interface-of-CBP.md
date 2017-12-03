@@ -12,10 +12,10 @@ On the RaspBerryPI write the following command in a Terminal window
 `ifconfig -a`
 From this find the local IP adress: 192.168.1.110 (just an example)
 
-In any browser on local network, just use
+In any browser type the following in the adress field:
 `192.168.1.110:5000` (example)
 
-Some users use tablets in their setup to control CBP over WLAN, with a cool screen with touch capability and only power 5V uUSB connected to the tablet.
+Some users use tablets in their setup to control CBP over WLAN, with a cool screen with touch capability with 5V uUSB connected to the tablet.
 
 ### IOS: (control over WLAN via Ipad or Iphone)
 use the CraftBeerPI APP from the APP store [Link](http://web.craftbeerpi.com/ios/)
