@@ -25,12 +25,6 @@ If you forgot, reinstall CBP or look in troubleshooting section of this wiki.
 
 Note: In CraftbeerPI , do not leave the offset blank, set it to 0. (if not the temperature may not be displayed)
 
-## Sensor error codes
-
-* 0   = data line or GND missing. Check connection
-* 85  = internal sensor error. Maybe the cable is too long
-* -127 = No supply voltage. Missing VSS
-
 ## Check if Temperature sensors is recognized by Raspberry / working.
 
 Check if the temperature sensors are found by the Raspberry Pi OS.
@@ -40,3 +34,12 @@ This way you can see if the connected sensor(s) work.
 
 All sensors is connected on the same bus, so if one is defect it can cause all sensors on the bus to fail.
 So test you're sensors one at the time to find a faulty one.
+
+## Guideline for installation
+Keep Mains power cables away from the thermometer sensors, Mains will interfere with the digital signals
+
+## Sensor error codes
+
+* 0   = data line or GND missing. Check connection
+* 85  = internal sensor error. Maybe the cable is too long
+* -127 = No supply voltage. Missing VSS
