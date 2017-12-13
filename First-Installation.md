@@ -1,6 +1,9 @@
-## Raspberry OS Installation
+## Raspberry OS Installation for Version 2.2
 Install Noobs Raspbain OS on your raspberry PI. A documentation how to setup the OS you will find on the following website: [raspberrypi.org](http://raspberrypi.org)
 
+Download the Jessie version , because there is issues with newer versions and CBP2.2
+Recommended: select NO to the first question regarding updating in the CBP installer.
+http://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip
 
 ## CraftBeerPI Installation
 The installation of CraftBeerPI is quite esay
