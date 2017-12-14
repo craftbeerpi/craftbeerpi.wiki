@@ -1,6 +1,7 @@
-## Raspberry OS Installation for Version 2.2 only
+## Raspberry OS Installation
 Install Noobs Raspbian OS on your raspberry PI. A documentation how to setup the OS you will find on the following website: [raspberrypi.org](http://raspberrypi.org)
 
+### Version 2.2 only
 because there is issues with newer versions of Rasbarian after Jessie and CBP2.2
 Download the Jessie version via this link. 
 http://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip
