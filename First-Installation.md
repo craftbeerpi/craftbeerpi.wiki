@@ -5,6 +5,7 @@ Install Noobs Raspbian OS on your raspberry PI. A documentation how to setup the
 because there is issues with newer versions of Rasbarian after Jessie version.
 Download the Jessie version via this link. 
 http://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip
+
 In the installer chose NO to update. (first question in the installer)
 
 ## CraftBeerPI Installation
