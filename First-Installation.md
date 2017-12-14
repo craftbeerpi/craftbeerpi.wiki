@@ -6,7 +6,7 @@ because there is issues with newer versions of Rasbarian after Jessie version.
 Download the Jessie version via this link. 
 http://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip
 
-In the installer chose NO to update. (first question in the installer)
+In the CBP installer chose NO to update. (first question in the installer)
 
 ## CraftBeerPI Installation
 The installation of CraftBeerPI is quite esay
