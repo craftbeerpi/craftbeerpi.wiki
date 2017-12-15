@@ -9,7 +9,10 @@ http://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-
 In the CBP installer chose NO to update. (first question in the installer)
 
 ## CraftBeerPI Installation
-The installation of CraftBeerPI is quite esay
+The installation of CraftBeerPI2.2 is quite esay, and described below.
+
+If you want to use CraftBeerPI3 , see this seperate github.
+[https://github.com/Manuel83/craftbeerpi3](https://github.com/Manuel83/craftbeerpi3)
 
 ### Connect to your Raspberry PI
 Log in to you Raspberry PI command line. You can do this by connecting a display, keyboard and mouse directly to your raspberry PI or you use an SSH connection from some other computer (your laptop)
