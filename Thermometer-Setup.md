@@ -7,7 +7,7 @@ Several sensors is supported, upto 10 can be shown on the control window.
 The sensor have three terminals: 
 * 1. Supply voltage : 5 V  (usually RED wire color)
 * 2. DQ: data line          (usually WHITE or YELLOW wire color)
-* 3. Ground                 (usually BLACK wire color)
+* 3. Ground                 (usually BLACK wire color, Blue seen also)
 
 A 4,7 kilo ohm pull-up resistor is required, from 3.3V to the DQ : data line. 
 
