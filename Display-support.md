@@ -1,4 +1,5 @@
 Display is supported via I2C pins coming from the Raspberry.
+
 Four pins is used: GND , 3.3V , GPIO02 (I2C SDA), GPIO03 (I2C SCL)
 
 Example of supported display : 2004 20X4 Character LCD Display
