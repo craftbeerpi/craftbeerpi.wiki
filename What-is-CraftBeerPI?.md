@@ -2,7 +2,7 @@ This wiki is applicable for CraftBeerPi 2.2, however a newer version is availabl
 You can chose to use either version.
 The CBP3 Wiki can be found here: https://github.com/Manuel83/craftbeerpi3
 
-CraftBeerPI is a brewing and fermentation controller, based on Raspberry pi running linux Debian ([RASPBIAN JESSIE WITH PIXEL](https://www.raspberrypi.org/downloads/raspbian/)).
+CraftBeerPI is a brewing and fermentation controller, based on Raspberry pi running linux Debian ([RASPBIAN JESSIE WITH PIXEL](https://www.raspberrypi.org/downloads/raspbian/)). Look in "first installation" for details.
 With suitable extension hardware it can control several heater/thermometer kettle setups.
 
 Several regulation schemes is available for controlling temperature (PID & others), and the ability to make mashing steps with desired temperature and time (duration). 
