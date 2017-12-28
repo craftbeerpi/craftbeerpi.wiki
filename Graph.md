@@ -17,6 +17,7 @@ K_1.templog  (_K_1 is the Brewing module data, sensor #1)
 F_1.templog  (_F_1 is the Fermentation module data, sensor #1)
 
 Both files is simply .csv files that can be imported to excel.
+
 Tip: When importing use both <space> and <comma> as the delimiter.
 
 To clear the data files, press the trashcan icon in the bottom of the screen.
