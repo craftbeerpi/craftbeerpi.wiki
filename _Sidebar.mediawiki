@@ -20,6 +20,7 @@
 *** [[PWM control Experimental ]]
 *** [[Manual PID adjustment]]
 ** [[Steps]]
+** [[Graph]]
 ** [[iSpindel]]
 ** [[Additional Hardware]]
 ** [[Import Recipes from Kleiner Brauhefer]]
