@@ -13,6 +13,7 @@ The raw data is also stored in log files found at:
 /home/pi/craftbeerpi/log
 
 K_1.templog  (_K_1 is the Brewing module data, sensor #1)
+
 F_1.templog  (_F_1 is the Fermentation module data, sensor #1)
 
 Both files is simply .csv files that can be imported to excel.
