@@ -1,6 +1,6 @@
-Display is supported via I2C pins coming from the Raspberry.
+4 line display is supported via I2C pins coming from the Raspberry.
 
-Four pins is used:
+Four pins is used for the display connection:
 1. GND
 2. 3.3V
 3. GPIO02 (I2C SDA)
