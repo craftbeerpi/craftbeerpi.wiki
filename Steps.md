@@ -30,7 +30,7 @@ There is also an option to import local sequences via the Yellow "arrow up" symb
 The recepies needs to be edited and checked so you're kettle name is used. (otherwise noting happens when you start the steps)
 
 Notes:
-- the buzzer (if used) gives a signal at
+the buzzer (if used) gives a signal at
 * start sequence
 * new step
 * stop sequence
