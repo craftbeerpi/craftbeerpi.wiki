@@ -36,7 +36,7 @@ All sensors is connected on the same bus, so if one is defect it can cause all s
 So test you're sensors one at the time to find a faulty one.
 
 ## Guideline for installation
-Keep Mains power cables away from the thermometer sensors, Mains will interfere with the digital signals
+Keep Mains power cables away from the thermometer sensors/cables. The reason is that Mains will interfere with the digital signals running on the temperature sensors.
 
 ## Sensor error codes
 
