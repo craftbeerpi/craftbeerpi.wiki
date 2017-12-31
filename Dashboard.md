@@ -17,7 +17,7 @@ example: PIDLogic
 
 ### Burner
 
-Manually starts the Heating element (chosen from hardware setup), this can be overruled if Automatic regulation is chosen (The car symbol)
+Manually starts the Heating element (chosen from hardware setup), this control will be overruled if Automatic regulation is activated (The car symbol)
 
 ### Dual circular arrow 
 
