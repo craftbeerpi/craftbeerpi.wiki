@@ -57,4 +57,4 @@ Sometime the database can be corrupted by trying to assign a temp device that do
 
 ### steps not working correctly
 
-User input (not confirmed): don't have åäö in steps. I noticed that the script has some bugs in handling some special characters.
+User input (not confirmed): don't have åäö in step names. I noticed that the script has some bugs in handling some special characters.
