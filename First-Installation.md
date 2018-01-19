@@ -8,6 +8,8 @@ http://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-
 
 In the CBP installer chose NO to update. (first question in the installer)
 
+For more background on this issue see [Issue log 197](https://github.com/Manuel83/craftbeerpi/issues/197)
+
 ## CraftBeerPI Installation
 The installation of CraftBeerPI2.2 is quite esay, and described below.
 
