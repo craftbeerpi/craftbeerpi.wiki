@@ -1,6 +1,7 @@
 * [[What is CraftBeerPI?]]
 * [[Hardware Installation]]
 ** [[GPIO Relay Setup]]
+** [[Raspberry power]]
 ** [[PiFace Setup]]
 ** [[Gembird Setup]]
 ** [[Thermometer Setup]]
