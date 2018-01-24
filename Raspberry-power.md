@@ -1,9 +1,10 @@
 ## 5V Power supply for the raspberry 
-Pi 3 needs 2.5A @ 5V just for itself. 2A charger is absolute minimum for any Pi used this way.
+It is recommended to use 5V/2A charger, this allows for full usage of the raspberry pi and also devices needed for the brewing.
 
 ## Power good LED on raspberry board
 
-if the red Power low Led (pwr) goes active , it means voltage on the raspberry is below 4.6 volt. 
-In Raspbarian OS, there will be displayed a yellow lightning in the top of the screen, to help user notice the low voltage detected on the Raspberry 5V supply.
+if the red Power low Led (PWR) Light up, it means that the voltage on the raspberry 5V is below 4.6 volt.
 
-It  means that current usage is too high in relation to Ampere rating on the power supply. You need a 5V supply with more Ampere rating, to avoid these low voltage warnings.
+In Raspbian OS there will be displayed a yellow lightning in the top of the screen, in order to notify the user of low voltage detected on the Raspberry 5V supply.
+
+To avoid this warning a charger with higher Ampere rating is needed.
