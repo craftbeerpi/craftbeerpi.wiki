@@ -1,7 +1,7 @@
 ## 5V Power supply for the raspberry 
 It is recommended to use 5V/2A charger, this allows for full usage of the raspberry pi and also devices needed for the brewing.
 
-If using a charger with higher ampere rating this in fully usable etc. 5V/2,5A
+using a charger with higher ampere rating is fully usable etc. 5V/2,5A.
 
 ## Power good LED on raspberry board
 
