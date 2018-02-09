@@ -21,6 +21,8 @@ The sensor(s) is usually mounted inside a thermowell mounted in the kettle.
 
 [Thermowell example](https://www.brewbuilder.co.uk/thermowell.html)
 
+[Thermowell for Fermentation example](https://www.aliexpress.com/item/Silicone-Stopper-Thermowell-Carboy-Stainless-Steel-304-Homebrew-Brewing-15/32787665650.html?shortkey=zIJnmeMj&addresstype=600)
+
 In case fermenting mode is used, it is mounted in the fermenter or fridge.
 
 Note that thermal grease in the thermowell will help to qucikly let temperature changes in the kettle to be detected, so this makes the regulation better/faster. But it can be omitted.
