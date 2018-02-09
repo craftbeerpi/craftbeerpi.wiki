@@ -16,6 +16,8 @@ The Raspberry PI uses GPIO4 for the data bus for the temperature sensors.
 
 The sensor(s) is usually mounted inside a thermowell mounted in the kettle.
  [(Thermowell example)](https://www.aliexpress.com/item/UST028-NPT-1-2-Thermowell-Immersion-Sleeve-Pocket-Stainless-Steel-304-for-Max-8mm-OD-Wire/32695736495.html?shortkey=VNr63Uvm&addresstype=600)
+[Angled Thermowell](https://www.ebay.ca/itm/350504194565?_trksid=p2060353.m1438.l2649&ssPageName=STRK%3AMEBIDX%3AIT)
+
 In case fermenting mode is used, it is mounted in the fermenter or fridge.
 
 Note that thermal grease in the thermowell will help to qucikly let temperature changes in the kettle to be detected, so this makes the regulation better/faster. But it can be omitted.
