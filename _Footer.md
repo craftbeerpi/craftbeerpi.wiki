@@ -1,1 +1,1 @@
-Also clear browsing data (Ctrl+Shft+del)
+Also clear browsing data (Chrome: Ctrl+Shft+del)
