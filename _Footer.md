@@ -1,0 +1,1 @@
+Also clear browsing data (Ctrl+Shft+del)
