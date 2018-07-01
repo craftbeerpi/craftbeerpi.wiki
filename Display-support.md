@@ -1,10 +1,14 @@
-4 line display is supported via I2C pins coming from the Raspberry.
+4 line x 20 char line display is supported via Raspberry PI I2C pins.
 
 Four pins is used for the display connection:
 * GND
 * 3.3V
 * GPIO02 (I2C SDA)
 * GPIO03 (I2C SCL)
+
+Displays can run from 3V3, but can be used from 5v also - but this requires a level shifter because RPI is 3.3V based.
+
+Current consumption is ~ 13mA at 3.3V
 
 Example of supported display : 2004 20X4 Character LCD Display
 [Display link](http://www.ebay.com/itm/172403282443?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT)
@@ -17,5 +21,6 @@ How to enable I2C on the Raspberry (for the display)
 More information on Display connectivity to Raspberry PI:
 [Link](http://www.raspberrypi-spy.co.uk/2015/05/using-an-i2c-enabled-lcd-screen-with-the-raspberry-pi/)
 
-Note:
-the current LCD driver supports the PCF8574 chip as used by the Sainsmart I2C LCD board
+Notes:
+* the current LCD driver supports the PCF8574 chip as used by the Sainsmart I2C LCD board
+* On CraftBeerpi3 , an Addon is installed in order to enable the LCD display function.
