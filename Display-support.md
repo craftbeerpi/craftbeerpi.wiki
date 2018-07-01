@@ -6,7 +6,9 @@ Four pins is used for the display connection:
 * GPIO02 (I2C SDA)
 * GPIO03 (I2C SCL)
 
-Displays can run from 3V3, but can be used from 5v also - but this requires a level shifter because RPI is 3.3V based.
+Displays can run directly from 3,3V.(turn potentiometer on the back so you can read the characters)
+
+If used from 5v, this requires a level shifter on the two I2C signals because RPI is 3.3V based.
 
 Current consumption is ~ 13mA at 3.3V
 
@@ -23,4 +25,5 @@ More information on Display connectivity to Raspberry PI:
 
 Notes:
 * the current LCD driver supports the PCF8574 chip as used by the Sainsmart I2C LCD board
+* The 3V3 is active as long as there is 5V on RPI (even in shutdown of the RPI)
 * On CraftBeerpi3 , an Addon is installed in order to enable the LCD display function.
