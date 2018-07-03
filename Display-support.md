@@ -8,7 +8,7 @@ Four pins is used for the display connection:
 
 Displays can run directly from 3,3V.(turn potentiometer on the back so you can read the characters they can be faint)
 
-If used from 5v, this requires a level shifter on the two I2C signals because RPI is 3.3V based.
+If display is poweed from 5v, it requires a level shifter on the two I2C signals because RPI is 3.3V based.
 
 Current consumption is ~ 13mA at 3.3V
 
