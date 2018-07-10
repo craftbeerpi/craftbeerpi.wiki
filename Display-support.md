@@ -23,7 +23,7 @@ How to enable I2C on the Raspberry (for the display)
 More information on Display connectivity to Raspberry PI:
 [Link](http://www.raspberrypi-spy.co.uk/2015/05/using-an-i2c-enabled-lcd-screen-with-the-raspberry-pi/)
 
-Excellent article that explain go in detail [Android Things article](https://www.hackster.io/davemckelvie/character-displays-with-android-things-6d44b1)
+Excellent article that explain go in detail [Hackster.io article](https://www.hackster.io/davemckelvie/character-displays-with-android-things-6d44b1)
 
 Notes:
 * the current LCD driver supports the PCF8574 chip as used by the Sainsmart I2C LCD board
