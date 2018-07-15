@@ -10,8 +10,6 @@ Displays can run directly from 3,3V.(turn potentiometer on the back so you can r
 
 If display is powered from 5v (recommended for best visual performance), it requires level shifters on the two I2C signals because RPI is 3.3V based.
 
-Current consumption is ~ 13mA at 3.3V
-
 Example of supported display : 2004 20X4 Character LCD Display
 [Display link](http://www.ebay.com/itm/172403282443?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT)
 
@@ -29,3 +27,5 @@ Notes:
 * the current LCD driver supports the PCF8574 chip as used by the Sainsmart I2C LCD board
 * The 3V3 is active as long as there is 5V on RPI (even in shutdown of the RPI)
 * On CraftBeerpi3 , an Addon is installed in order to enable the LCD display function.
+* Display current consumption is ~ 40mA at 5V
+* Display current consumption is ~ 13mA at 3.3V
