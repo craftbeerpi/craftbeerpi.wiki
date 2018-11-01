@@ -15,7 +15,7 @@ The Buffalo CE208 seems to have a near identical internal construction (the pote
 To interface a Hendi induction cooker it's necessary to isolate the cooker (that is the chassis and all signal wires) from the RPi. For example with opto couplers. This is an example of a working schematic (tested with FOD817B opto couplers):
 ![Hendi interface schematic](https://shbf.se/bryggaren/download/file.php?id=1866&mode=view) 
 
-By adding two relays and some kind of control for them it would be easy to switch between external control and original control of the Hendi cooker. The adapter board in [this repository](https://github.com/HMGrunthos/IsolatedPowerControl) provides for switching between external control and the original potentiometer though it does require an external I2C connection.
+The addition of two relays and some kind of control for them it would be an easy extension to the existing external of the Hendi cooker described here. The adapter board in [this repository](https://github.com/HMGrunthos/IsolatedPowerControl) provides for switching between external control and the original potentiometer though it does require an external I2C connection.
 
 #CraftBeerPi setup
 Right now there are two Hendi modules "hendipid.py" and "hendipowerctrl.py". The first one is used when controlling the temperature of the wort, the second one is used when boiling. When using the power control module the output power is controlled by setting the "target temperature" for example a "target temperature" of 45 will correspond to about 2000W. 
